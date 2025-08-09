@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Formulir Orang Tua PPDB</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="form-section">
+      <h2>Data Orang Tua</h2>
+      <label>Nama Orang Tua:</label>
+      <input type="text" id="o_nama">
+      <label>Alamat Orang Tua:</label>
+      <textarea id="o_alamat"></textarea>
+      <label>Tanggal Lahir Orang Tua:</label>
+      <input type="date" id="o_tanggal_lahir">
+      <label>Pekerjaan:</label>
+      <input type="text" id="o_pekerjaan">
+      <label>Penghasilan Perbulan (Rp):</label>
+      <input type="number" id="o_penghasilan">
+      <label>Nomor HP Orang Tua:</label>
+      <input type="text" id="o_hp">
+      <div class="action-buttons">
+        <button class="btn" onclick="window.location.href='form_siswa.html'">Kembali</button>
+        <button class="btn secondary" onclick="simpanOrtu()">Lanjut Validasi</button>
+      </div>
+    </div>
+  </div>
+  <div class="footer">Powered by kelas ANAK UTY &mdash; &copy; 2025 SMK INTERAKSI MANUSIA KOMPUTER</div>
+  <script src="main.js"></script>
+  <script>
+    if (!localStorage.getItem("currentUser")) window.location.href = "index.html";
+  </script>
+</body>
+</html>

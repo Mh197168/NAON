@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PPDB SMK IMK Landing</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>PPDB SMK INTERAKSI MANUSIA KOMPUTER</h1>
+    <div class="subtitle">Penerimaan Peserta Didik Baru Tahun Ajaran 2025/2026</div>
+    <div class="alert">
+      <span><strong>Gelombang 1 telah DITUTUP.</strong> Silakan mendaftar melalui Gelombang 2.</span>
+    </div>
+    <div class="section info-section">
+      <h2>Pilihan Gelombang Pendaftaran</h2>
+      <div class="gelombang">
+        <div class="gelombang-card disabled">
+          <div class="label">Ditutup</div>
+          <h3>Gelombang 1</h3>
+          <p>Periode: 1 Januari 2025 - 30 Juni 2025</p>
+          <button class="btn" disabled>Daftar (Tutup)</button>
+        </div>
+        <div class="gelombang-card">
+          <div class="label" style="background:#388e3c;">Dibuka</div>
+          <h3>Gelombang 2</h3>
+          <p>Periode: 1 Juli 2025 - 31 Agustus 2025</p>
+          <a class="btn secondary" href="form_siswa.html">Daftar Sekarang</a>
+        </div>
+      </div>
+    </div>
+    <div class="section info-section contact" style="margin-top:36px;">
+      <h2>Kontak & Informasi</h2>
+      <p>
+        Untuk informasi lebih lanjut, silakan hubungi:<br>
+        <strong>Telp/WA:</strong> 0812-3456-7890<br>
+        <strong>Email:</strong> info@smkimk.sch.id<br>
+        <strong>Alamat:</strong> Jl. Teknologi No. 123, Yogyakarta
+      </p>
+    </div>
+  </div>
+  <div class="footer">Powered by kelas ANAK UTY &mdash; &copy; 2025 SMK INTERAKSI MANUSIA KOMPUTER</div>
+  <script>
+    if (!localStorage.getItem("currentUser")) window.location.href = "index.html";
+  </script>
+</body>
+</html>

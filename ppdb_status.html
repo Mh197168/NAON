@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Status Kelulusan PPDB</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="form-section">
+      <h2>Status Kelulusan</h2>
+      <div class="info" id="kelulusanInfo"></div>
+      <div class="contact">
+        <h3>Informasi & Kontak Panitia</h3>
+        <p>📍 Alamat: Jl. Teknologi No. 123, Yogyakarta</p>
+        <p>📞 Telp: 0812-3456-7890</p>
+        <p>✉️ Email: info@smkimk.sch.id</p>
+        <p>🌐 Website: www.smkimk.sch.id</p>
+      </div>
+      <div class="action-buttons">
+        <button class="btn" onclick="window.location.href='landing.html'">Kembali ke Beranda</button>
+      </div>
+    </div>
+  </div>
+  <div class="footer">Powered by kelas ANAK UTY &mdash; &copy; 2025 SMK INTERAKSI MANUSIA KOMPUTER</div>
+  <script src="main.js"></script>
+  <script>
+    if (!localStorage.getItem("currentUser")) window.location.href = "index.html";
+    tampilKelulusan();
+  </script>
+</body>
+</html>
